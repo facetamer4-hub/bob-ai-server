@@ -1,0 +1,15 @@
+
+{
+  "name": "bob-ai-server",
+  "version": "1.0.0",
+  "description": "BOB Arabic AI Assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "openai": "^5.12.2",
+    "cors": "^2.8.5"
+  }
+}
